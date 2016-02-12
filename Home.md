@@ -1,7 +1,7 @@
 Welcome to the emNutt wiki!
 ## Communication:
 * https://ihris.slack.com/archives/idhack2016
-* https://ihris.slack.com/archives/macm
+* https://ihris.slack.com/archives/mhero
 
 ## Resources:
 * mACM standard: http://ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_mACM.pdf
@@ -24,4 +24,8 @@ Identifiers are linked to for patients and providers in these above FHIR resourc
 
 
 ## FHIR Server
+In your communication, you need to either embed the practitioner or patient resource or you need to pass a reference to it.  If you pass a reference to it, should need a valid FHIR server setup.
+
+You can see an example practitioner resource here:
+  http://  ec2-54-159-147-144.compute-1.amazonaws.com:8984/CSD/csr/DHIS2-ec2/careServicesRequest/urn:openhie.org:openinfoman-fhir:fhir_practitioner_read/adapter/fhir/Practitioner/urn:uuid:11115a11-e4d7-3629-9e58-c524dcb85b1f
 
