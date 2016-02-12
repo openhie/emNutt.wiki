@@ -19,8 +19,8 @@ In particular take a look at:
 * mACMReporter.prototype.SendMessage 
 
 Identifiers are linked to for patients and providers in these above FHIR resources.  This could be phone or email (according to the spec).  They could also be user ids for software applications.  For example a user id in DHIS2 is linked with:
-# provider.identifier.system = http://play.dhis2.org/demo 
-# provider.identifier.value = the user ID
+* provider.identifier.system = http://play.dhis2.org/demo 
+* provider.identifier.value = the user ID
 
 
 ## FHIR Server
